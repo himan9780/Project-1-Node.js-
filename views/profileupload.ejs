@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Profile 🎉</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Glassmorphism card */
+    .glass {
+      background: rgba(30, 30, 30, 0.6);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-black min-h-screen flex items-center justify-center text-gray-200 font-sans">
+
+  <div class="glass p-8 rounded-2xl shadow-2xl w-full max-w-md border border-purple-800 flex flex-col items-center space-y-6">
+    
+    <h1 class="text-3xl font-extrabold text-purple-400 text-center mb-4">📸 Upload Profile Picture</h1>
+    <p class="text-gray-400 text-center mb-4">Choose a file from your computer and upload it.</p>
+
+    <form autocomplete="off" action="/upload" method="post" enctype="multipart/form-data" class="w-full flex flex-col space-y-4">
+      
+      <label class="block text-gray-300 font-medium mb-1">Select Image</label>
+      <input 
+        type="file" 
+        name="image" 
+        class="w-full text-gray-200 bg-gray-800 border border-gray-700 rounded-lg py-2 px-3 cursor-pointer hover:border-purple-500 transition"
+        required
+      >
+
+      <button type="submit" 
+        class="w-full bg-gradient-to-r from-purple-600 via-pink-600 to-red-500 text-white font-bold py-2 rounded-lg shadow-lg hover:scale-105 hover:shadow-pink-500/40 transition transform duration-300">
+        🚀 Upload
+      </button>
+    </form>
+
+    <a href="/profile" 
+       class="mt-4 text-purple-400 hover:text-purple-300 transition text-sm">
+       ← Back to Profile
+    </a>
+
+  </div>
+
+</body>
+</html>
